@@ -1,4 +1,4 @@
-##Otto Daniels (me)
+## Otto Daniels (me)
 
 i. I would like to create something within the realm of online multiplayer strategy gaming.
 
@@ -12,9 +12,9 @@ iv. End goal would be to at least have a basic serer to handle basic gameplay me
 
 
 
-##Nick Lennox: 
+## Nick Lennox: 
 
 I haven't decided on exactly what I'd like to work on, but I've been exploring working with BakkesMod. As far as I'm aware there aren't any other open-source mods like this one. I gravitated towards this project in particular because I've been using it for many years as a utility tool for Rocket League. This SDK allows for plugins to be built on top of it, similar to plugins found here. From what I've seen most plugins are exclusively written in C++ which wouldn't be too difficult to brush up on. I don't believe I'd need to include anything additional in the tech stack - just the dependencies in the SDK. By the end of working with this mod, I'd like to have at least one plugin made, but ideally I'd have several plugins built once I get the hang of working with the BakkesMod DLL.
 
 
-###Neither of my other teammates provided their wiki to include in my report.
+### Neither of my other teammates provided their wiki to include in my report.
