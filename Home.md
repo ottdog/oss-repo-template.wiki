@@ -1,1 +1,1 @@
-Welcome to the oss-repo-template wiki!
+# See page "lab 3 part 1" for my wiki entry
